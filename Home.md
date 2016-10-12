@@ -11,6 +11,8 @@
 Deployment is done by pushing to `master` on Pantheon. This Github repo is used as a remote per 
 https://pantheon.io/docs/guides/collaborative-development/
 
+Installing [Kalabox](http://www.kalabox.io/) is an easy way to develop locally, it integrates with Pantheon -- simply sign in and select Gambit Jr. to install on your localhost.
+
 ### Plugins
 
 * [WP REST API](http://v2.wp-api.org/) -- provides the `/wp-json/wp/v2/` endpoints
