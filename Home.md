@@ -13,6 +13,6 @@ https://pantheon.io/docs/guides/collaborative-development/
 
 ### Plugins
 
-* WP REST API -- provides the `/wp-json/wp/v2/` endpoints
-* Pods -- provides custom content types, used to define `campaignbot` and `donorschoosebot` endpoints
-* Gambit - custom plugin used to modify default responses returned by WP REST API
+* [WP REST API](http://v2.wp-api.org/) -- provides the `/wp-json/wp/v2/` endpoints
+* [Pods](http://pods.io/) -- provides custom content types, used to define `campaignbot` and `donorschoosebot` endpoints
+* [Gambit](https://github.com/DoSomething/gambit-jr/pull/1) - custom plugin used to modify default responses returned by WP REST API
