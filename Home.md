@@ -1,5 +1,7 @@
 ## API
 
+The Gambit Jr API provides the content we send from the [Gambit chatbot](https://github.com/DoSomething/gambit/wiki/Gambit-Jr).
+
 * http://dev-gambit-jr.pantheonsite.io/wp-json/wp/v2/campaignbots
 * http://dev-gambit-jr.pantheonsite.io/wp-json/wp/v2/donorschoosebots
 
